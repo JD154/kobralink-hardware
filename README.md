@@ -1,10 +1,10 @@
 # KobraLink Hardware · R4
 
-[Montaje en español](MONTAJE.md) · [Print files](print/) · [CAD](cad/) · [Wiring diagram](wiring/usb-c.svg) · [Pinout](wiring/pinout.md) · [References](NOTICE.md)
+[Montaje en español](MONTAJE.md) · [KobraLink Software](https://github.com/JD154/kobralink-software) · [Print files](print/) · [CAD](cad/) · [Wiring diagram](wiring/usb-c.svg) · [Pinout](wiring/pinout.md) · [References](NOTICE.md)
 
 KobraLink connects the original **Anycubic Kobra Go display** to a **LOLIN S2 Mini (ESP32-S2)** using the stock ten-wire ribbon. The adapter mounts on the right rail in the electronics bay. The S2 receives power through USB-C and supplies the panel through the ribbon. The printer mainboard stays separate.
 
-The tested build uses the **R4 plate**, the **normal IDC guide** and a separate **Open Bench Rail bracket**. This repository contains the mechanical designs, wiring and assembly instructions. Firmware and host software are maintained separately.
+The tested build uses the **R4 plate**, the **normal IDC guide** and a separate **Open Bench Rail bracket**. This repository contains the mechanical designs, wiring and assembly instructions. Once the adapter is assembled, follow the [interactive setup guide](https://github.com/JD154/kobralink-software/blob/main/docs/setup.md#interactive-setup) to install the Linux service and pair the ESP32-S2.
 
 ![R4 adapter, USB-C on the left and the normal IDC guide on the right](images/adapter-r4-usb.png)
 
