@@ -1,6 +1,6 @@
 # KobraLink Hardware R4 · Montaje en la Kobra Go
 
-[Inicio](README.md) · [Lista de materiales](README.md#parts) · [Diagrama de soldadura](wiring/usb-c.svg) · [Tabla de conexiones](wiring/pinout.md)
+[Inicio](README.md) · [KobraLink Software](https://github.com/JD154/kobralink-software) · [Lista de materiales](README.md#parts) · [Diagrama de soldadura](wiring/usb-c.svg) · [Tabla de conexiones](wiring/pinout.md)
 
 ![Adaptador R4 con alimentación por USB-C](images/adapter-r4-usb.png)
 
@@ -24,3 +24,7 @@ Imprime el [plate R4](print/plate-r4.3mf) con las pestañas hacia arriba y la [g
 3. Alimenta el conjunto por el USB-C de la S2. El [JST opcional](optional/README.md) queda fuera de este montaje. Nunca combines ambas entradas.
 
 [Tabla de conexiones](wiring/pinout.md) · [Referencias](NOTICE.md)
+
+## Instalación del software
+
+Con el adaptador montado, sigue la [guía en español de KobraLink Software](https://github.com/JD154/kobralink-software/blob/main/docs/es.md) para instalar el servicio en Linux, grabar el firmware en la S2 y comprobar la conexión.
